@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Guia de Primeiros Socorros</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #d32f2f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section {
+      background-color: white;
+      border-left: 5px solid #d32f2f;
+      margin-bottom: 20px;
+      padding: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #d32f2f;
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #d32f2f;
+      color: white;
+      padding: 10px;
+      position: relative;
+      bottom: 0;
+      width: 100%;
+    }
+
+    a {
+      color: #d32f2f;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .important {
+      background-color: #fff3cd;
+      padding: 10px;
+      border-left: 4px solid #ffc107;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Guia de Primeiros Socorros</h1>
+    <p>Instruções básicas para situações de emergência</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Engasgo</h2>
+      <p>Se a pessoa estiver engasgada e não conseguir falar, tossir ou respirar:</p>
+      <ul>
+        <li>Fique atrás da pessoa e incline levemente o tronco dela para frente.</li>
+        <li>Dê 5 tapas fortes entre as escápulas (nas costas).</li>
+        <li>Se não funcionar, faça a manobra de Heimlich:</li>
+        <ul>
+          <li>Coloque os braços ao redor da cintura da pessoa.</li>
+          <li>Feche uma mão e posicione entre o umbigo e o esterno.</li>
+          <li>Com a outra mão, pressione com força para cima e para dentro.</li>
+        </ul>
+      </ul>
+      <div class="important">
+        <strong>Atenção:</strong> Em bebês, nunca fazer Heimlich. Leve ao hospital imediatamente.
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Parada Cardíaca</h2>
+      <p>Se a pessoa estiver inconsciente e sem respiração:</p>
+      <ul>
+        <li>Ligue 192 (SAMU) imediatamente.</li>
+        <li>Inicie a RCP (reanimação cardiopulmonar):</li>
+        <ul>
+          <li>Coloque as mãos sobre o peito da pessoa (centro do tórax).</li>
+          <li>Comprima forte e rápido, cerca de 100 a 120 vezes por minuto.</li>
+          <li>Continue até a chegada do socorro ou recuperação dos sinais.</li>
+        </ul>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Hemorragias</h2>
+      <p>Para controlar sangramentos intensos:</p>
+      <ul>
+        <li>Use uma gaze ou pano limpo para aplicar pressão direta sobre o ferimento.</li>
+        <li>Se possível, eleve o membro afetado.</li>
+        <li>Não retire objetos presos no ferimento.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Queimaduras</h2>
+      <p>Em caso de queimaduras leves a moderadas:</p>
+      <ul>
+        <li>Resfrie a área com água corrente fria por 10 a 15 minutos.</li>
+        <li>Não use pasta de dente, manteiga ou pomadas caseiras.</li>
+        <li>Cubra com pano limpo e vá ao hospital se necessário.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Desmaios</h2>
+      <p>Se alguém desmaiar:</p>
+      <ul>
+        <li>Deite a pessoa de costas com as pernas elevadas.</li>
+        <li>Afrouxe roupas apertadas.</li>
+        <li>Verifique respiração e pulso.</li>
+        <li>Se não recuperar em 1-2 minutos, chame ajuda médica.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Fraturas</h2>
+      <p>Se suspeitar de fratura em um membro:</p>
+      <ul>
+        <li>Não tente movimentar o local da fratura.</li>
+        <li>Imobilize o membro com talas ou objetos rígidos e macios.</li>
+        <li>Procure atendimento médico urgente.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Intoxicações</h2>
+      <p>Se a pessoa ingerir substância tóxica ou venenosa:</p>
+      <ul>
+        <li>Tente identificar o produto consumido.</li>
+        <li>Não provoque vômito sem orientação médica.</li>
+        <li>Ligue para o Centro de Intoxicações pelo telefone 192 ou vá ao hospital.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>8. Choque Elétrico</h2>
+      <p>Se alguém sofrer choque elétrico:</p>
+      <ul>
+        <li>Desligue a fonte de energia antes de tocar na vítima.</li>
+        <li>Se não for possível desligar, use um material isolante (madeira, borracha) para afastar a vítima da fonte.</li>
+        <li>Verifique respiração e batimentos cardíacos.</li>
+        <li>Se necessário, inicie a RCP e chame o socorro.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>9. Convulsões</h2>
+      <p>Se alguém estiver tendo uma convulsão:</p>
+      <ul>
+        <li>Não segure a pessoa ou coloque objetos na boca dela.</li>
+        <li>Afaste objetos perigosos do entorno para evitar acidentes.</li>
+        <li>Coloque a pessoa de lado para evitar sufocamento.</li>
+        <li>Após a convulsão, aguarde a recuperação e procure ajuda médica.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contato de Emergência</h2>
+      <ul>
+        <li><strong>SAMU:</strong> 192</li>
+        <li><strong>Bombeiros:</strong> 193</li>
+        <li><strong>Polícia:</strong> 190</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Guia de Primeiros Socorros | Este site não substitui atendimento médico.</p>
+  </footer>
+</body>
+</html>
